@@ -1,0 +1,7 @@
+.{
+    .name = .kh,
+    .version = "0.0.1",
+    .minimum_zig_version = "0.17.0",
+    .paths = .{ "build.zig", "build.zig.zon", "src", "include", "LICENSE", "README.md" },
+    .fingerprint = 0x84b949f98fe6be79,
+}
